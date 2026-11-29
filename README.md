@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Handle Time Zones and Daylight Saving in Python Scripts](https://tonycantave.com/blog/python-time-zones-daylight-saving)
 * [How I Clean Messy Text in Python Before Matching Records](https://tonycantave.com/blog/python-clean-messy-text-matching)
 * [How I Handle Errors in Small Python Scripts Without Hiding Bugs](https://tonycantave.com/blog/python-error-handling-small-scripts)
 * [Python f Strings for Readable Reports: How I Format Small Script Output](https://tonycantave.com/blog/python-f-strings-readable-reports)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [How I Use Python Sets to Reconcile Two Exports in Seconds](https://tonycantave.com/blog/python-sets-reconcile-exports)
 * [A One Week Small Business Saturday Plan for Connecticut Shops](https://tonycantave.com/blog/small-business-saturday-plan-connecticut)
 * [How I Use Python Generators to Process Big Files Without Running Out of Memory](https://tonycantave.com/blog/python-generators-large-files)
-* [My CompTIA Network+ Notes on Troubleshooting DNS and DHCP](https://tonycantave.com/blog/network-plus-dns-dhcp-troubleshooting)
