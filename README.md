@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Summarize Small Business Numbers with Python's statistics Module](https://tonycantave.com/blog/python-statistics-module-small-business-numbers)
 * [How I Handle Time Zones and Daylight Saving in Python Scripts](https://tonycantave.com/blog/python-time-zones-daylight-saving)
 * [How I Clean Messy Text in Python Before Matching Records](https://tonycantave.com/blog/python-clean-messy-text-matching)
 * [How I Handle Errors in Small Python Scripts Without Hiding Bugs](https://tonycantave.com/blog/python-error-handling-small-scripts)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [How Python's enumerate and zip Cleaned Up My Loops](https://tonycantave.com/blog/python-enumerate-zip-cleaner-loops)
 * [How I Use Python Sets to Reconcile Two Exports in Seconds](https://tonycantave.com/blog/python-sets-reconcile-exports)
 * [A One Week Small Business Saturday Plan for Connecticut Shops](https://tonycantave.com/blog/small-business-saturday-plan-connecticut)
-* [How I Use Python Generators to Process Big Files Without Running Out of Memory](https://tonycantave.com/blog/python-generators-large-files)
