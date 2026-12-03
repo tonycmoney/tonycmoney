@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [Summarizing Records in Python with itertools: chain, groupby, islice and accumulate](https://tonycantave.com/blog/python-itertools-groupby-chain-islice-accumulate)
 * [Cleaning a Messy List in JavaScript with map, filter and reduce](https://tonycantave.com/blog/cleaning-messy-lists-javascript-map-filter-reduce)
 * [How I Check a Python Code Sample Before It Goes Into AI Training Data](https://tonycantave.com/blog/checking-python-code-samples-for-ai-training)
 * [How I Summarize Small Business Numbers with Python's statistics Module](https://tonycantave.com/blog/python-statistics-module-small-business-numbers)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [Python f Strings for Readable Reports: How I Format Small Script Output](https://tonycantave.com/blog/python-f-strings-readable-reports)
 * [Hashing, Encryption and Encoding: My Security+ Notes With Python Examples](https://tonycantave.com/blog/security-plus-hashing-encryption-encoding-python)
 * [How I Sort Report Data in Python With sorted, key and itemgetter](https://tonycantave.com/blog/python-sorted-key-report-data)
-* [How Python's enumerate and zip Cleaned Up My Loops](https://tonycantave.com/blog/python-enumerate-zip-cleaner-loops)
