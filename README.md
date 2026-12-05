@@ -29,6 +29,8 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [Caching API Data in the Browser with localStorage: Keep the Last Good Copy](https://tonycantave.com/blog/javascript-localstorage-cache-last-good-copy)
+* [Fetching Data in JavaScript with async and await: Timeouts, Errors and Retries](https://tonycantave.com/blog/javascript-fetch-async-await-timeouts-retries)
 * [Summarizing Records in Python with itertools: chain, groupby, islice and accumulate](https://tonycantave.com/blog/python-itertools-groupby-chain-islice-accumulate)
 * [Cleaning a Messy List in JavaScript with map, filter and reduce](https://tonycantave.com/blog/cleaning-messy-lists-javascript-map-filter-reduce)
 * [How I Check a Python Code Sample Before It Goes Into AI Training Data](https://tonycantave.com/blog/checking-python-code-samples-for-ai-training)
@@ -37,5 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [How I Clean Messy Text in Python Before Matching Records](https://tonycantave.com/blog/python-clean-messy-text-matching)
 * [How I Handle Errors in Small Python Scripts Without Hiding Bugs](https://tonycantave.com/blog/python-error-handling-small-scripts)
 * [Python f Strings for Readable Reports: How I Format Small Script Output](https://tonycantave.com/blog/python-f-strings-readable-reports)
-* [Hashing, Encryption and Encoding: My Security+ Notes With Python Examples](https://tonycantave.com/blog/security-plus-hashing-encryption-encoding-python)
-* [How I Sort Report Data in Python With sorted, key and itemgetter](https://tonycantave.com/blog/python-sorted-key-report-data)
