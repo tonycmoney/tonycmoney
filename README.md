@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [Pulling Clean Fields Out of Messy Text with Python Regular Expressions](https://tonycantave.com/blog/python-regex-extract-fields-messy-text)
 * [Caching API Data in the Browser with localStorage: Keep the Last Good Copy](https://tonycantave.com/blog/javascript-localstorage-cache-last-good-copy)
 * [Fetching Data in JavaScript with async and await: Timeouts, Errors and Retries](https://tonycantave.com/blog/javascript-fetch-async-await-timeouts-retries)
 * [Summarizing Records in Python with itertools: chain, groupby, islice and accumulate](https://tonycantave.com/blog/python-itertools-groupby-chain-islice-accumulate)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [How I Handle Time Zones and Daylight Saving in Python Scripts](https://tonycantave.com/blog/python-time-zones-daylight-saving)
 * [How I Clean Messy Text in Python Before Matching Records](https://tonycantave.com/blog/python-clean-messy-text-matching)
 * [How I Handle Errors in Small Python Scripts Without Hiding Bugs](https://tonycantave.com/blog/python-error-handling-small-scripts)
-* [Python f Strings for Readable Reports: How I Format Small Script Output](https://tonycantave.com/blog/python-f-strings-readable-reports)
