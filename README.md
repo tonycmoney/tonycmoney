@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [Finding Duplicate Files in Python with hashlib and Chunked Reads](https://tonycantave.com/blog/python-find-duplicate-files-hashlib)
 * [Spreading Repeated Items Evenly in Python Without Back to Back Repeats](https://tonycantave.com/blog/python-even-rotation-no-back-to-back-repeats)
 * [Finding Records That Do Not Match with SQL LEFT JOIN and NOT EXISTS](https://tonycantave.com/blog/sql-left-join-not-exists-find-missing-records)
 * [Pulling Clean Fields Out of Messy Text with Python Regular Expressions](https://tonycantave.com/blog/python-regex-extract-fields-messy-text)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [Cleaning a Messy List in JavaScript with map, filter and reduce](https://tonycantave.com/blog/cleaning-messy-lists-javascript-map-filter-reduce)
 * [How I Check a Python Code Sample Before It Goes Into AI Training Data](https://tonycantave.com/blog/checking-python-code-samples-for-ai-training)
 * [How I Summarize Small Business Numbers with Python's statistics Module](https://tonycantave.com/blog/python-statistics-module-small-business-numbers)
-* [How I Handle Time Zones and Daylight Saving in Python Scripts](https://tonycantave.com/blog/python-time-zones-daylight-saving)
