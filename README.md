@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Speed Up Repeated Lookups in Python with functools.lru_cache](https://tonycantave.com/blog/python-lru-cache-repeated-lookups)
 * [CompTIA Security+ Notes: Practicing Least Privilege on a Real Linux Box](https://tonycantave.com/blog/comptia-security-plus-least-privilege-notes)
 * [How I Add Logging to Small Python Scripts Instead of Using print](https://tonycantave.com/blog/python-logging-small-scripts)
 * [Finding Duplicate Files in Python with hashlib and Chunked Reads](https://tonycantave.com/blog/python-find-duplicate-files-hashlib)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [Caching API Data in the Browser with localStorage: Keep the Last Good Copy](https://tonycantave.com/blog/javascript-localstorage-cache-last-good-copy)
 * [Fetching Data in JavaScript with async and await: Timeouts, Errors and Retries](https://tonycantave.com/blog/javascript-fetch-async-await-timeouts-retries)
 * [Summarizing Records in Python with itertools: chain, groupby, islice and accumulate](https://tonycantave.com/blog/python-itertools-groupby-chain-islice-accumulate)
-* [Cleaning a Messy List in JavaScript with map, filter and reduce](https://tonycantave.com/blog/cleaning-messy-lists-javascript-map-filter-reduce)
