@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [What Route Dispatch Taught Me About Tracking Status in Python](https://tonycantave.com/blog/route-dispatch-status-tracking-python)
 * [How I Speed Up Repeated Lookups in Python with functools.lru_cache](https://tonycantave.com/blog/python-lru-cache-repeated-lookups)
 * [CompTIA Security+ Notes: Practicing Least Privilege on a Real Linux Box](https://tonycantave.com/blog/comptia-security-plus-least-privilege-notes)
 * [How I Add Logging to Small Python Scripts Instead of Using print](https://tonycantave.com/blog/python-logging-small-scripts)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [Pulling Clean Fields Out of Messy Text with Python Regular Expressions](https://tonycantave.com/blog/python-regex-extract-fields-messy-text)
 * [Caching API Data in the Browser with localStorage: Keep the Last Good Copy](https://tonycantave.com/blog/javascript-localstorage-cache-last-good-copy)
 * [Fetching Data in JavaScript with async and await: Timeouts, Errors and Retries](https://tonycantave.com/blog/javascript-fetch-async-await-timeouts-retries)
-* [Summarizing Records in Python with itertools: chain, groupby, islice and accumulate](https://tonycantave.com/blog/python-itertools-groupby-chain-islice-accumulate)
