@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [A Last Two Weeks of December Checklist for Connecticut Small Businesses](https://tonycantave.com/blog/december-checklist-ct-small-business)
 * [How I Check for Overlapping Time Slots in Python](https://tonycantave.com/blog/python-overlapping-time-slots)
 * [What Route Dispatch Taught Me About Tracking Status in Python](https://tonycantave.com/blog/route-dispatch-status-tracking-python)
 * [How I Speed Up Repeated Lookups in Python with functools.lru_cache](https://tonycantave.com/blog/python-lru-cache-repeated-lookups)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [Spreading Repeated Items Evenly in Python Without Back to Back Repeats](https://tonycantave.com/blog/python-even-rotation-no-back-to-back-repeats)
 * [Finding Records That Do Not Match with SQL LEFT JOIN and NOT EXISTS](https://tonycantave.com/blog/sql-left-join-not-exists-find-missing-records)
 * [Pulling Clean Fields Out of Messy Text with Python Regular Expressions](https://tonycantave.com/blog/python-regex-extract-fields-messy-text)
-* [Caching API Data in the Browser with localStorage: Keep the Last Good Copy](https://tonycantave.com/blog/javascript-localstorage-cache-last-good-copy)
