@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Save Files in Python Without Corrupting Them](https://tonycantave.com/blog/atomic-file-writes-python)
 * [A Last Two Weeks of December Checklist for Connecticut Small Businesses](https://tonycantave.com/blog/december-checklist-ct-small-business)
 * [How I Check for Overlapping Time Slots in Python](https://tonycantave.com/blog/python-overlapping-time-slots)
 * [What Route Dispatch Taught Me About Tracking Status in Python](https://tonycantave.com/blog/route-dispatch-status-tracking-python)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [Finding Duplicate Files in Python with hashlib and Chunked Reads](https://tonycantave.com/blog/python-find-duplicate-files-hashlib)
 * [Spreading Repeated Items Evenly in Python Without Back to Back Repeats](https://tonycantave.com/blog/python-even-rotation-no-back-to-back-repeats)
 * [Finding Records That Do Not Match with SQL LEFT JOIN and NOT EXISTS](https://tonycantave.com/blog/sql-left-join-not-exists-find-missing-records)
-* [Pulling Clean Fields Out of Messy Text with Python Regular Expressions](https://tonycantave.com/blog/python-regex-extract-fields-messy-text)
