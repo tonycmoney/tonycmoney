@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Use Python's heapq to Pick Top Items and Run a Simple Priority Queue](https://tonycantave.com/blog/python-heapq-top-items-priority-queue)
 * [Why I Use Python's decimal Module for Money Math](https://tonycantave.com/blog/decimal-money-math-python)
 * [How I Save Files in Python Without Corrupting Them](https://tonycantave.com/blog/atomic-file-writes-python)
 * [A Last Two Weeks of December Checklist for Connecticut Small Businesses](https://tonycantave.com/blog/december-checklist-ct-small-business)
@@ -38,4 +39,3 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [CompTIA Security+ Notes: Practicing Least Privilege on a Real Linux Box](https://tonycantave.com/blog/comptia-security-plus-least-privilege-notes)
 * [How I Add Logging to Small Python Scripts Instead of Using print](https://tonycantave.com/blog/python-logging-small-scripts)
 * [Finding Duplicate Files in Python with hashlib and Chunked Reads](https://tonycantave.com/blog/python-find-duplicate-files-hashlib)
-* [Spreading Repeated Items Evenly in Python Without Back to Back Repeats](https://tonycantave.com/blog/python-even-rotation-no-back-to-back-repeats)
