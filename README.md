@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Review AI Generated UI Screens Against a Rubric](https://tonycantave.com/blog/reviewing-ai-generated-ui-screens-rubric)
 * [How I Use Python's difflib to Catch Near Duplicate Names](https://tonycantave.com/blog/python-difflib-near-duplicate-names)
 * [How I Use Python's heapq to Pick Top Items and Run a Simple Priority Queue](https://tonycantave.com/blog/python-heapq-top-items-priority-queue)
 * [Why I Use Python's decimal Module for Money Math](https://tonycantave.com/blog/decimal-money-math-python)
@@ -38,4 +39,4 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [What Route Dispatch Taught Me About Tracking Status in Python](https://tonycantave.com/blog/route-dispatch-status-tracking-python)
 * [How I Speed Up Repeated Lookups in Python with functools.lru_cache](https://tonycantave.com/blog/python-lru-cache-repeated-lookups)
 * [CompTIA Security+ Notes: Practicing Least Privilege on a Real Linux Box](https://tonycantave.com/blog/comptia-security-plus-least-privilege-notes)
-* [How I Add Logging to Small Python Scripts Instead of Using print](https://tonycantave.com/blog/python-logging-small-scripts)
+
