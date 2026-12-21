@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Use Python's bisect Module to Sort Values Into Ranges](https://tonycantave.com/blog/python-bisect-sort-values-into-ranges)
 * [How I Review AI Generated UI Screens Against a Rubric](https://tonycantave.com/blog/reviewing-ai-generated-ui-screens-rubric)
 * [How I Use Python's difflib to Catch Near Duplicate Names](https://tonycantave.com/blog/python-difflib-near-duplicate-names)
 * [How I Use Python's heapq to Pick Top Items and Run a Simple Priority Queue](https://tonycantave.com/blog/python-heapq-top-items-priority-queue)
@@ -38,5 +39,4 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [How I Check for Overlapping Time Slots in Python](https://tonycantave.com/blog/python-overlapping-time-slots)
 * [What Route Dispatch Taught Me About Tracking Status in Python](https://tonycantave.com/blog/route-dispatch-status-tracking-python)
 * [How I Speed Up Repeated Lookups in Python with functools.lru_cache](https://tonycantave.com/blog/python-lru-cache-repeated-lookups)
-* [CompTIA Security+ Notes: Practicing Least Privilege on a Real Linux Box](https://tonycantave.com/blog/comptia-security-plus-least-privilege-notes)
 
