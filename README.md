@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Use Python Context Managers So My Scripts Clean Up After Themselves](https://tonycantave.com/blog/python-context-managers-cleanup)
 * [How I Check Subnets in Python With the ipaddress Module](https://tonycantave.com/blog/python-ipaddress-subnet-checks)
 * [How I Use Python's bisect Module to Sort Values Into Ranges](https://tonycantave.com/blog/python-bisect-sort-values-into-ranges)
 * [How I Review AI Generated UI Screens Against a Rubric](https://tonycantave.com/blog/reviewing-ai-generated-ui-screens-rubric)
@@ -38,5 +39,4 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [How I Save Files in Python Without Corrupting Them](https://tonycantave.com/blog/atomic-file-writes-python)
 * [A Last Two Weeks of December Checklist for Connecticut Small Businesses](https://tonycantave.com/blog/december-checklist-ct-small-business)
 * [How I Check for Overlapping Time Slots in Python](https://tonycantave.com/blog/python-overlapping-time-slots)
-* [What Route Dispatch Taught Me About Tracking Status in Python](https://tonycantave.com/blog/route-dispatch-status-tracking-python)
 
