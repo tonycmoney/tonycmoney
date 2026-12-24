@@ -29,6 +29,7 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 
 ## Writing
 
+* [How I Use Python's deque to Keep Recent History and Rolling Averages](https://tonycantave.com/blog/python-deque-recent-history)
 * [How I Use Python Context Managers So My Scripts Clean Up After Themselves](https://tonycantave.com/blog/python-context-managers-cleanup)
 * [How I Check Subnets in Python With the ipaddress Module](https://tonycantave.com/blog/python-ipaddress-subnet-checks)
 * [How I Use Python's bisect Module to Sort Values Into Ranges](https://tonycantave.com/blog/python-bisect-sort-values-into-ranges)
@@ -38,5 +39,4 @@ CompTIA A+ | Network+ | Security+ | Cloud+ | CySA+
 * [Why I Use Python's decimal Module for Money Math](https://tonycantave.com/blog/decimal-money-math-python)
 * [How I Save Files in Python Without Corrupting Them](https://tonycantave.com/blog/atomic-file-writes-python)
 * [A Last Two Weeks of December Checklist for Connecticut Small Businesses](https://tonycantave.com/blog/december-checklist-ct-small-business)
-* [How I Check for Overlapping Time Slots in Python](https://tonycantave.com/blog/python-overlapping-time-slots)
 
